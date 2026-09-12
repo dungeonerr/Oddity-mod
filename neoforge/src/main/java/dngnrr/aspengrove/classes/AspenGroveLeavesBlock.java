@@ -39,7 +39,7 @@ public class AspenGroveLeavesBlock extends LeavesBlock {
                 double xSpeed = (random.nextDouble() - 0.5) * 0.02;
                 double ySpeed = -0.04 - random.nextDouble() * 0.03;
                 double zSpeed = (random.nextDouble() - 0.5) * 0.02;
-                float[] color = new float[]{0.8F, 0.78F, 0.0F};
+                float[] color = new float[]{1.0F, 0.84F, 0.0F};
                 level.addParticle(
                         ColorParticleOption.create(ParticleTypes.TINTED_LEAVES, color[0], color[1], color[2]),
                         x, y, z,
